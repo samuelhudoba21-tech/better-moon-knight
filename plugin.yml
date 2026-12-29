@@ -1,0 +1,7 @@
+name: MoonKnight
+version: '3.0'
+main: sk.moonknight.MoonKnightPlugin
+api-version: '26.3'
+commands:
+  moon:
+    description: Moon Knight recepty
